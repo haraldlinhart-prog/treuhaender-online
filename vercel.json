@@ -1,7 +1,7 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "destination": "https://www.german-nominee.de/",
       "permanent": true
     }
